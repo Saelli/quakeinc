@@ -11,37 +11,37 @@ import {
 
 const features = [
   {
-    icon: <MessageSquare className="h-6 w-6 text-primary" />,
+    icon: <MessageSquare className="h-6 w-6 text-primary-foreground" />,
     title: 'AI-Powered Chat Support',
     description:
       'Instant, intelligent answers for your users. Our AI chat handles common questions, freeing up your team for complex issues.',
   },
   {
-    icon: <Calculator className="h-6 w-6 text-primary" />,
+    icon: <Calculator className="h-6 w-6 text-primary-foreground" />,
     title: 'Interactive Cost Estimator',
     description:
       'Get transparent, real-time price estimates. Our tool helps you budget effectively by selecting the features you need.',
   },
   {
-    icon: <FileText className="h-6 w-6 text-primary" />,
+    icon: <FileText className="h-6 w-6 text-primary-foreground" />,
     title: 'Easy Website Requests',
     description:
       'Start your project in minutes. Fill out our detailed form to tell us your goals, and we’ll get back to you with a plan.',
   },
   {
-    icon: <Mail className="h-6 w-6 text-primary" />,
+    icon: <Mail className="h-6 w-6 text-primary-foreground" />,
     title: 'Streamlined Contact',
     description:
       'Connect with us effortlessly. Request a free consultation, website audit, or a custom proposal through our simple contact form.',
   },
   {
-    icon: <Smartphone className="h-6 w-6 text-primary" />,
+    icon: <Smartphone className="h-6 w-6 text-primary-foreground" />,
     title: 'Fully Responsive Design',
     description:
       'Your website will look and work perfectly on any device, from desktops to smartphones, ensuring a great user experience for all visitors.',
   },
   {
-    icon: <Search className="h-6 w-6 text-primary" />,
+    icon: <Search className="h-6 w-6 text-primary-foreground" />,
     title: 'SEO-Friendly Foundation',
     description:
       'We build websites with search engine optimization in mind, helping you rank higher and attract more organic traffic from day one.',
@@ -68,7 +68,7 @@ export function FeaturesSection() {
               key={feature.title}
               className="flex flex-col items-start p-6 text-left"
             >
-              <div className="mb-4 rounded-full bg-secondary p-3">
+              <div className="mb-4 rounded-full bg-primary p-3">
                 {feature.icon}
               </div>
               <CardHeader className="p-0">
