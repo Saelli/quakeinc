@@ -1,23 +1,22 @@
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
 export function HeroSection() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-background');
-
   return (
-    <section className="relative h-[80vh] min-h-[500px] w-full p-0">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
+    <section className="relative h-[80vh] min-h-[500px] w-full overflow-hidden p-0">
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 z-0 h-full w-full object-cover"
+      >
+        <source
+          src="https://videos.pexels.com/video-files/3214539/3214539-hd_1920_1080_25fps.mp4"
+          type="video/mp4"
         />
-      )}
+        Your browser does not support the video tag.
+      </video>
       <div className="absolute inset-0 bg-gradient-to-t from-primary/50 to-primary/80" />
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-primary-foreground">
         <div className="container mx-auto px-4">
