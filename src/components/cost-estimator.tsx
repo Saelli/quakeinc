@@ -25,7 +25,7 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
 import { getCostEstimate } from '@/app/actions';
 import { type InteractiveCostEstimatorOutput } from '@/ai/flows/interactive-cost-estimator';
-import { DollarSign, Lightbulb, Loader2, Sparkles } from 'lucide-react';
+import { DollarSign, Lightbulb, Loader2, Sparkles, Clock } from 'lucide-react';
 
 const formSchema = z.object({
   initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
@@ -216,10 +216,16 @@ export function CostEstimator() {
           )}
           {estimate && (
             <div className="space-y-6 animate-in fade-in-50 duration-500">
-               <div>
-                <h3 className="flex items-center gap-2 text-lg font-semibold"><DollarSign size={20} className="text-primary"/>Estimated Price</h3>
-                <p className="text-4xl font-bold text-primary">${estimate.estimatedPrice.toLocaleString()}</p>
-              </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 className="flex items-center gap-2 text-lg font-semibold"><DollarSign size={20} className="text-primary"/>Estimated Price</h3>
+                        <p className="text-4xl font-bold text-primary">${estimate.estimatedPrice.toLocaleString()}</p>
+                    </div>
+                    <div>
+                        <h3 className="flex items-center gap-2 text-lg font-semibold"><Clock size={20} className="text-primary"/>Estimated Duration</h3>
+                        <p className="text-3xl font-bold text-primary">{estimate.estimatedDuration}</p>
+                    </div>
+                </div>
               <div>
                 <h3 className="flex items-center gap-2 text-lg font-semibold"><Lightbulb size={20} className="text-primary"/>Suggested Options</h3>
                 <ul className="mt-2 list-disc list-inside space-y-1 text-muted-foreground">

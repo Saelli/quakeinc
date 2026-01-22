@@ -27,6 +27,9 @@ const InteractiveCostEstimatorOutputSchema = z.object({
     .array(z.string())
     .describe('AI-suggested options based on the initial selection.'),
   estimatedPrice: z.number().describe('The estimated price based on the selections.'),
+  estimatedDuration: z
+    .string()
+    .describe('The estimated time to build the project (e.g., "2-4 weeks").'),
   reasoning: z.string().describe('The AI reasoning behind the suggested options and price.'),
 });
 
@@ -44,18 +47,18 @@ const prompt = ai.definePrompt({
   name: 'interactiveCostEstimatorPrompt',
   input: {schema: InteractiveCostEstimatorInputSchema},
   output: {schema: InteractiveCostEstimatorOutputSchema},
-  prompt: `You are a cost estimator for website and app development. Based on the user's initial selection and optional add-ons, suggest appropriate options and provide a real-time price estimate.
+  prompt: `You are a cost estimator for website and app development. Based on the user's initial selection and optional add-ons, suggest appropriate options and provide a real-time price estimate and duration.
 
 Initial Selection: {{{initialSelection}}}
 Add-ons: {{#if addOns}}{{#each addOns}}{{{this}}}{{#unless @last}}, {{/unless}}{{/each}}{{else}}None{{/if}}
 
-Consider the following factors when suggesting options and estimating the price:
+Consider the following factors when suggesting options and estimating the price and duration:
 - Complexity of the project
 - Number of features
 - Design requirements
 - Technology stack
 
-Output the suggested options, estimated price, and your reasoning.
+Output the suggested options, estimated price, estimated duration, and your reasoning.
 
 Output format: JSON`,
 });
