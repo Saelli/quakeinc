@@ -12,7 +12,7 @@ export function HeroSection() {
         className="absolute inset-0 z-0 h-full w-full object-cover"
       >
         <source
-          src="https://videos.pexels.com/video-files/3214539/3214539-hd_1920_1080_25fps.mp4"
+          src="https://videos.pexels.com/video-files/853875/853875-hd_1920_1080_25fps.mp4"
           type="video/mp4"
         />
         Your browser does not support the video tag.
