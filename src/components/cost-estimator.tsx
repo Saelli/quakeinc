@@ -36,6 +36,9 @@ const addOnsList = [
   { id: 'cms', label: 'Content Management System (CMS)' },
   { id: 'analytics', label: 'Advanced Analytics Integration' },
   { id: 'support', label: 'Priority Support Plan' },
+  { id: 'ai-features', label: 'AI Features' },
+  { id: 'payments', label: 'Payment Integration' },
+  { id: 'admin-dashboard', label: 'Admin Dashboard' },
 ];
 
 export function CostEstimator() {

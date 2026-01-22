@@ -114,6 +114,9 @@ export async function getCostEstimate(
     if (input.addOns.includes('cms')) price += 1000;
     if (input.addOns.includes('analytics')) price += 750;
     if (input.addOns.includes('support')) price += 500;
+    if (input.addOns.includes('ai-features')) price += 2500;
+    if (input.addOns.includes('payments')) price += 1200;
+    if (input.addOns.includes('admin-dashboard')) price += 2000;
   }
 
   // Simulate network latency for a better user experience
