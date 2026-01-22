@@ -1,9 +1,4 @@
 'use server';
-import {
-  interactiveCostEstimator,
-  type InteractiveCostEstimatorInput,
-  type InteractiveCostEstimatorOutput,
-} from '@/ai/flows/interactive-cost-estimator';
 import { z } from 'zod';
 
 // Contact Form Action
@@ -75,14 +70,57 @@ export async function submitWebsiteRequest(data: z.infer<typeof websiteRequestSc
 
 
 // Cost Estimator Action
+const costEstimatorInputSchema = z.object({
+  initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
+  addOns: z.array(z.string()).optional(),
+});
+
+export type CostEstimatorInput = z.infer<typeof costEstimatorInputSchema>;
+
+export type CostEstimatorOutput = {
+  estimatedPrice: number;
+  estimatedDuration: string;
+};
+
+
 export async function getCostEstimate(
-  input: InteractiveCostEstimatorInput
-): Promise<InteractiveCostEstimatorOutput> {
-  try {
-    const result = await interactiveCostEstimator(input);
-    return result;
-  } catch (error) {
-    console.error('Cost Estimator Error:', error);
-    throw new Error('Failed to get cost estimate. Please try again.');
+  input: CostEstimatorInput
+): Promise<CostEstimatorOutput> {
+  
+  let price = 0;
+  let duration = '';
+
+  switch (input.initialSelection) {
+    case 'website':
+      price = 2000;
+      duration = '2-4 weeks';
+      break;
+    case 'app':
+      price = 5000;
+      duration = '4-6 weeks';
+      break;
+    case 'both':
+      price = 6000;
+      duration = '6-8 weeks';
+      break;
+    case 'mock-up':
+      price = 500;
+      duration = '1 week';
+      break;
   }
+
+  if (input.addOns) {
+    if (input.addOns.includes('ecommerce')) price += 1500;
+    if (input.addOns.includes('cms')) price += 1000;
+    if (input.addOns.includes('analytics')) price += 750;
+    if (input.addOns.includes('support')) price += 500;
+  }
+
+  // Simulate network latency for a better user experience
+  await new Promise(resolve => setTimeout(resolve, 1000));
+
+  return {
+    estimatedPrice: price,
+    estimatedDuration: duration,
+  };
 }

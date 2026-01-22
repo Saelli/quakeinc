@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { useForm, Controller } from 'react-hook-form';
+import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
 import {
@@ -23,9 +23,8 @@ import {
 } from '@/components/ui/form';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
-import { getCostEstimate } from '@/app/actions';
-import { type InteractiveCostEstimatorOutput } from '@/ai/flows/interactive-cost-estimator';
-import { DollarSign, Lightbulb, Loader2, Sparkles, Clock } from 'lucide-react';
+import { getCostEstimate, type CostEstimatorOutput } from '@/app/actions';
+import { DollarSign, Loader2, Clock, Calculator } from 'lucide-react';
 
 const formSchema = z.object({
   initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
@@ -40,7 +39,7 @@ const addOnsList = [
 ];
 
 export function CostEstimator() {
-  const [estimate, setEstimate] = useState<InteractiveCostEstimatorOutput | null>(null);
+  const [estimate, setEstimate] = useState<CostEstimatorOutput | null>(null);
   const [isLoading, setIsLoading] = useState(false);
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -184,7 +183,7 @@ export function CostEstimator() {
                     Calculating...
                   </>
                 ) : (
-                  'Generate Estimate'
+                  'Calculate Estimate'
                 )}
               </Button>
             </CardFooter>
@@ -195,17 +194,17 @@ export function CostEstimator() {
       <Card className="flex flex-col">
         <CardHeader>
           <CardTitle className="font-headline flex items-center gap-2">
-            <Sparkles className="text-accent"/> Your AI-Powered Estimate
+            <Calculator className="text-accent"/> Your Estimate
           </CardTitle>
           <CardDescription>
-            Our AI analyzes your selections to provide a tailored estimate and suggestions.
+            Here is the price estimate based on your selections.
           </CardDescription>
         </CardHeader>
         <CardContent className="flex-grow">
           {isLoading && (
             <div className="flex h-full flex-col items-center justify-center text-center">
               <Loader2 className="h-12 w-12 animate-spin text-primary" />
-              <p className="mt-4 font-semibold">Generating your estimate...</p>
+              <p className="mt-4 font-semibold">Calculating your estimate...</p>
               <p className="text-sm text-muted-foreground">Please wait a moment.</p>
             </div>
           )}
@@ -226,16 +225,6 @@ export function CostEstimator() {
                         <p className="text-3xl font-bold text-primary">{estimate.estimatedDuration}</p>
                     </div>
                 </div>
-              <div>
-                <h3 className="flex items-center gap-2 text-lg font-semibold"><Lightbulb size={20} className="text-primary"/>Suggested Options</h3>
-                <ul className="mt-2 list-disc list-inside space-y-1 text-muted-foreground">
-                    {estimate.suggestedOptions.map(opt => <li key={opt}>{opt}</li>)}
-                </ul>
-              </div>
-               <div>
-                <h3 className="flex items-center gap-2 text-lg font-semibold">Reasoning</h3>
-                <p className="mt-2 text-sm text-muted-foreground italic">"{estimate.reasoning}"</p>
-              </div>
             </div>
           )}
         </CardContent>
