@@ -7,9 +7,9 @@ import { Footer } from '@/components/layout/footer';
 import { AIChatWidget } from '@/components/ai-chat-widget';
 
 export const metadata: Metadata = {
-  title: 'LaunchPad Websites | Custom Web Design for Small Businesses',
+  title: 'Quake Technology | Custom Web Design for Small Businesses',
   description:
-    'We build custom, responsive, and SEO-friendly websites to help your small business grow. Get a free consultation today.',
+    'We build robust, scalable, and secure web solutions for modern businesses.',
 };
 
 export default function RootLayout({

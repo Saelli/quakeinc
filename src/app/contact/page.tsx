@@ -7,8 +7,8 @@ const contactDetails = [
   {
     icon: <Mail className="h-6 w-6 text-primary" />,
     title: 'Email',
-    value: 'contact@launchpad.com',
-    href: 'mailto:contact@launchpad.com',
+    value: 'contact@quaketech.com',
+    href: 'mailto:contact@quaketech.com',
   },
   {
     icon: <Phone className="h-6 w-6 text-primary" />,

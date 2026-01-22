@@ -30,7 +30,7 @@ const prompt = ai.definePrompt({
   name: 'aiChatSupportPrompt',
   input: {schema: AIChatSupportInputSchema},
   output: {schema: AIChatSupportOutputSchema},
-  prompt: `You are an AI-powered chat support assistant for LaunchPad Websites. Your goal is to answer user questions about the company and its services.
+  prompt: `You are an AI-powered chat support assistant for Quake Technology. Your goal is to answer user questions about the company and its services.
 
   If you cannot resolve the question, set isResolved to false.
 

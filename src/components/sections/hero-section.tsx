@@ -22,11 +22,10 @@ export function HeroSection() {
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-primary-foreground">
         <div className="container mx-auto px-4">
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            Launch Your Business to New Heights
+            Engineering Resilient Digital Experiences
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-primary-foreground/90 md:text-xl">
-            We craft stunning, high-performance websites that captivate your
-            audience and drive growth for your small business.
+            We craft robust, high-performance websites that withstand challenges and drive growth for your business.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Button

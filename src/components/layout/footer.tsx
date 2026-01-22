@@ -11,7 +11,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <Logo />
             <p className="text-sm text-muted-foreground">
-              Empowering small businesses with powerful, custom-built websites.
+              Building resilient digital foundations for your business.
             </p>
           </div>
           <div>
@@ -107,7 +107,7 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm text-muted-foreground">
           <p>
-            © {new Date().getFullYear()} LaunchPad Websites. All rights
+            © {new Date().getFullYear()} Quake Technology. All rights
             reserved.
           </p>
         </div>
