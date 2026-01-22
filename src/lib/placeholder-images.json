@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Modern office space with computers and creative professionals working.",
+      "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzY5MTA5MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "website-design-service",
+      "description": "A close-up of a designer sketching a website layout on a piece of paper.",
+      "imageUrl": "https://images.unsplash.com/photo-1617328332024-e5a942ff38bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWJzaXRlJTIwc2tldGNofGVufDB8fHx8MTc2OTExMTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website sketch"
+    },
+    {
+      "id": "consulting-service",
+      "description": "Two business professionals in a meeting, discussing a chart on a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1688380692117-63178554d76d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzY5MDMxNTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "feature-responsive-design",
+      "description": "A website shown on a laptop, tablet, and phone screen side-by-side.",
+      "imageUrl": "https://images.unsplash.com/photo-1691073112675-9685bc6779bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZXNwb25zaXZlJTIwZGVzaWdufGVufDB8fHx8MTc2OTA3MTc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "responsive design"
+    },
+    {
+      "id": "feature-seo",
+      "description": "A magnifying glass over a search engine results page, highlighting the top result.",
+      "imageUrl": "https://images.unsplash.com/photo-1674027326254-88c960d8e561?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZWFyY2glMjBlbmdpbmV8ZW58MHx8fHwxNzY5MTExMTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "search engine"
+    },
+    {
+      "id": "feature-support",
+      "description": "A friendly customer support agent with a headset on, smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjdXN0b21lciUyMHN1cHBvcnR8ZW58MHx8fHwxNzY5MDgyNDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer support"
+    },
+    {
+      "id": "contact-hero",
+      "description": "A stylish desk with a phone, notebook, and a cup of coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1561754825-6f9d7b82322d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNrJTIwc2V0dXB8ZW58MHx8fHwxNzY5MDMzMTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk setup"
+    },
+    {
+      "id": "pricing-hero",
+      "description": "An abacus with colorful beads on a clean, light background.",
+      "imageUrl": "https://images.unsplash.com/photo-1700153064339-c78295b0c86e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYmFjdXMlMjBjYWxjdWxhdG9yfGVufDB8fHx8MTc2OTExMTE2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abacus calculator"
+    }
+  ]
 }
