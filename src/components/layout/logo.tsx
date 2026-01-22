@@ -11,7 +11,7 @@ export function Logo({ textColorClass }: { textColorClass?: string }) {
         textColorClass || 'text-primary'
       )}
     >
-      <div className="rounded-md bg-primary p-2 text-primary-foreground">
+      <div className="rounded-md bg-primary-foreground p-2 text-primary">
         <Zap className="h-5 w-5" />
       </div>
       <span className="hidden sm:inline-block font-headline">

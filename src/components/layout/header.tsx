@@ -70,7 +70,7 @@ export function Header() {
         'sticky top-0 z-40 w-full transition-all duration-300',
         isScrolled
           ? 'border-b border-primary-foreground/20 bg-primary/80 backdrop-blur-sm'
-          : 'bg-transparent'
+          : 'bg-primary'
       )}
     >
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
