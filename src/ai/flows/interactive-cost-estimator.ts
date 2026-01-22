@@ -47,20 +47,32 @@ const prompt = ai.definePrompt({
   name: 'interactiveCostEstimatorPrompt',
   input: {schema: InteractiveCostEstimatorInputSchema},
   output: {schema: InteractiveCostEstimatorOutputSchema},
-  prompt: `You are a cost estimator for website and app development. Based on the user's initial selection and optional add-ons, suggest appropriate options and provide a real-time price estimate and duration.
+  system: `You are a cost estimator for website and app development. Your task is to provide a cost estimate based on user selections.
+
+You must respond in valid JSON format that conforms to the output schema.
+
+Here are some pricing guidelines:
+- A basic website is around $2,000.
+- A basic mobile app is around $5,000.
+- A website and app combo is around $6,000.
+- A mock-up is around $500.
+- E-commerce add-on: +$1,500
+- CMS add-on: +$1,000
+- Advanced Analytics: +$750
+- Priority Support: +$500/mo (but for the estimate, just add $500 as a one-time fee to represent this).
+
+The duration should be estimated as follows:
+- Website: 2-4 weeks
+- App: 4-6 weeks
+- Both: 6-8 weeks
+- Mock-up: 1 week
+
+Always provide a reasoning for your estimate.`,
+  prompt: `Based on the following user selections, provide a cost estimate.
 
 Initial Selection: {{{initialSelection}}}
 Add-ons: {{#if addOns}}{{#each addOns}}{{{this}}}{{#unless @last}}, {{/unless}}{{/each}}{{else}}None{{/if}}
-
-Consider the following factors when suggesting options and estimating the price and duration:
-- Complexity of the project
-- Number of features
-- Design requirements
-- Technology stack
-
-Output the suggested options, estimated price, estimated duration, and your reasoning.
-
-Output format: JSON`,
+`,
 });
 
 const interactiveCostEstimatorFlow = ai.defineFlow(
