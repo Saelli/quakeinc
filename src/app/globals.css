@@ -4,26 +4,26 @@
 
 @layer base {
   :root {
-    --background: 0 3% 92.5%;
+    --background: 0 3% 74%;
     --foreground: 212 87% 8%;
     --card: 0 0% 100%;
     --card-foreground: 212 87% 8%;
     --popover: 0 0% 100%;
     --popover-foreground: 212 87% 8%;
-    --primary: 169 71% 25%;
+    --primary: 0 83% 24%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 160 93% 23%;
+    --secondary: 208 86% 9%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 3% 74%;
+    --muted: 0 3% 85%;
     --muted-foreground: 212 87% 8%;
-    --accent: 212 87% 8%;
+    --accent: 169 71% 25%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 83% 24%;
     --destructive-foreground: 0 0% 98%;
     --border: 0 3% 85%;
     --input: 0 3% 88%;
-    --ring: 169 71% 25%;
-    --cta: 0 83% 34%;
+    --ring: 0 83% 24%;
+    --cta: 160 93% 23%;
     --cta-foreground: 0 0% 98%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
@@ -40,20 +40,20 @@
     --card-foreground: 0 3% 80%;
     --popover: 212 87% 8%;
     --popover-foreground: 0 3% 80%;
-    --primary: 169 71% 35%;
+    --primary: 0 83% 44%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 160 93% 33%;
+    --secondary: 208 86% 15%;
     --secondary-foreground: 0 0% 98%;
     --muted: 212 87% 15%;
     --muted-foreground: 0 3% 60%;
-    --accent: 0 83% 44%;
+    --accent: 169 71% 35%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 83% 44%;
     --destructive-foreground: 0 0% 98%;
     --border: 212 87% 15%;
     --input: 212 87% 15%;
-    --ring: 169 71% 45%;
-    --cta: 0 83% 44%;
+    --ring: 0 83% 44%;
+    --cta: 160 93% 33%;
     --cta-foreground: 0 0% 98%;
   }
 }
