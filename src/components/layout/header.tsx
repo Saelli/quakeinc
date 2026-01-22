@@ -34,33 +34,29 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const NavLink = ({
-    href,
-    label,
-    mobile = false,
-  }: {
-    href: string;
-    label: string;
-    mobile?: boolean;
-  }) => {
+  const NavLink = ({ href, label }: { href: string; label: string }) => {
     const isActive = pathname === href;
-    const useDarkText = isScrolled || mobile;
     return (
       <Link
         href={href}
         className={cn(
-          'font-medium transition-colors',
-          isActive
-            ? useDarkText
-              ? 'text-primary'
-              : 'text-primary-foreground'
-            : useDarkText
-            ? 'text-muted-foreground'
-            : 'text-primary-foreground/80',
-          useDarkText ? 'hover:text-primary' : 'hover:text-primary-foreground',
-          mobile
-            ? 'block w-full rounded-md p-3 text-lg hover:bg-muted'
-            : 'rounded-md px-3 py-2 text-sm'
+          'rounded-md px-3 py-2 text-sm font-medium transition-colors hover:text-primary-foreground',
+          isActive ? 'text-primary-foreground' : 'text-primary-foreground/80'
+        )}
+      >
+        {label}
+      </Link>
+    );
+  };
+
+  const MobileNavLink = ({ href, label }: { href: string; label: string }) => {
+    const isActive = pathname === href;
+    return (
+      <Link
+        href={href}
+        className={cn(
+          'block w-full rounded-md p-3 text-lg font-medium transition-colors hover:bg-muted hover:text-primary',
+          isActive ? 'text-primary' : 'text-muted-foreground'
         )}
       >
         {label}
@@ -73,16 +69,12 @@ export function Header() {
       className={cn(
         'sticky top-0 z-40 w-full transition-all duration-300',
         isScrolled
-          ? 'border-b bg-background/95 backdrop-blur-sm'
-          : 'bg-primary'
+          ? 'border-b border-primary-foreground/20 bg-primary/80 backdrop-blur-sm'
+          : 'bg-transparent'
       )}
     >
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
-        <Logo
-          textColorClass={
-            isScrolled ? 'text-primary' : 'text-primary-foreground'
-          }
-        />
+        <Logo textColorClass="text-primary-foreground" />
 
         <nav className="hidden items-center space-x-2 md:flex">
           {navLinks.map((link) => (
@@ -94,11 +86,7 @@ export function Header() {
           <Button
             asChild
             variant="outline"
-            className={cn(
-              'hidden sm:inline-flex',
-              !isScrolled &&
-                'border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary'
-            )}
+            className="hidden sm:inline-flex border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary"
           >
             <Link href="/request-website">Request a Website</Link>
           </Button>
@@ -115,10 +103,7 @@ export function Header() {
                 <Button
                   variant="ghost"
                   size="icon"
-                  className={cn(
-                    !isScrolled &&
-                      'text-primary-foreground hover:bg-white/10 hover:text-primary-foreground'
-                  )}
+                  className="text-primary-foreground hover:bg-white/10 hover:text-primary-foreground"
                 >
                   <Menu className="h-6 w-6" />
                   <span className="sr-only">Toggle Menu</span>
@@ -132,7 +117,7 @@ export function Header() {
                 </SheetHeader>
                 <div className="mt-8 grid gap-4">
                   {navLinks.map((link) => (
-                    <NavLink key={link.href} {...link} mobile />
+                    <MobileNavLink key={link.href} {...link} />
                   ))}
                   <Button asChild size="lg" className="mt-4">
                     <Link href="/request-website">Request a Website</Link>
