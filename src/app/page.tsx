@@ -7,6 +7,7 @@ import { HowItWorksSection } from '@/components/sections/how-it-works-section';
 import { PortfolioSection } from '@/components/sections/portfolio-section';
 import { TestimonialsSection } from '@/components/sections/testimonials-section';
 import { FaqSection } from '@/components/sections/faq-section';
+import { WhyChooseUsSection } from '@/components/sections/why-choose-us-section';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <HeroSection />
       <ServicesSection />
       <HowItWorksSection />
+      <WhyChooseUsSection />
       <FeaturesSection />
       <PortfolioSection />
       <CostEstimatorSection />
