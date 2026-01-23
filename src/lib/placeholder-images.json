@@ -41,6 +41,24 @@
       "description": "An abacus with colorful beads on a clean, light background.",
       "imageUrl": "https://images.unsplash.com/photo-1700153064339-c78295b0c86e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYmFjdXMlMjBjYWxjdWxhdG9yfGVufDB8fHx8MTc2OTExMTE2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "abacus calculator"
+    },
+    {
+      "id": "portfolio-restaurant",
+      "description": "A modern, clean website for a local restaurant, shown on a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1762631885032-2fdd7cb10b50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXN0YXVyYW50JTIwd2Vic2l0ZXxlbnwwfHx8fDE3NjkxMTc1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant website"
+    },
+    {
+      "id": "portfolio-salon",
+      "description": "A stylish and easy-to-use booking website for a hair salon.",
+      "imageUrl": "https://images.unsplash.com/photo-1585131545183-6083dfc2f79c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2Fsb24lMjB3ZWJzaXRlfGVufDB8fHx8MTc2OTE4NTQzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salon website"
+    },
+    {
+      "id": "portfolio-ecommerce",
+      "description": "A starter e-commerce store for a small business, showcasing products.",
+      "imageUrl": "https://images.unsplash.com/photo-1688561809321-e51e8a4d6651?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlY29tbWVyY2UlMjBzdG9yZXxlbnwwfHx8fDE3NjkxODI5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce store"
     }
   ]
 }

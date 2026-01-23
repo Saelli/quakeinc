@@ -24,12 +24,15 @@ import {
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
 import { getCostEstimate, type CostEstimatorOutput } from '@/app/actions';
-import { DollarSign, Loader2, Clock, Calculator } from 'lucide-react';
+import { DollarSign, Loader2, Clock, Calculator, Send } from 'lucide-react';
+import Link from 'next/link';
 
 const formSchema = z.object({
   initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
   addOns: z.array(z.string()).optional(),
 });
+
+type FormSchema = z.infer<typeof formSchema>;
 
 const addOnsList = [
   { id: 'ecommerce', label: 'E-commerce Functionality' },
@@ -44,8 +47,9 @@ const addOnsList = [
 export function CostEstimator() {
   const [estimate, setEstimate] = useState<CostEstimatorOutput | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const [formValues, setFormValues] = useState<FormSchema | null>(null);
 
-  const form = useForm<z.infer<typeof formSchema>>({
+  const form = useForm<FormSchema>({
     resolver: zodResolver(formSchema),
     defaultValues: {
       initialSelection: 'website',
@@ -53,9 +57,10 @@ export function CostEstimator() {
     },
   });
 
-  async function onSubmit(values: z.infer<typeof formSchema>) {
+  async function onSubmit(values: FormSchema) {
     setIsLoading(true);
     setEstimate(null);
+    setFormValues(values);
     try {
       const result = await getCostEstimate(values);
       setEstimate(result);
@@ -64,6 +69,24 @@ export function CostEstimator() {
     } finally {
       setIsLoading(false);
     }
+  }
+
+  const formatQuoteForMessage = () => {
+    if (!formValues || !estimate) return '';
+    let message = 'I would like to request a quote with the following options:\n\n';
+    message += `Project Type: ${formValues.initialSelection}\n`;
+    if (formValues.addOns && formValues.addOns.length > 0) {
+      message += 'Add-ons:\n';
+      formValues.addOns.forEach(addOnId => {
+        const addOn = addOnsList.find(a => a.id === addOnId);
+        if (addOn) {
+          message += `- ${addOn.label}\n`;
+        }
+      });
+    }
+    message += `\nEstimated Price: $${estimate.estimatedPrice.toLocaleString()}`;
+    message += `\nEstimated Duration: ${estimate.estimatedDuration}`;
+    return message;
   }
 
   return (
@@ -78,6 +101,9 @@ export function CostEstimator() {
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)}>
             <CardContent className="space-y-8">
+              <p className="text-center text-sm text-muted-foreground">
+                Get a quick estimate in 30 seconds.
+              </p>
               <FormField
                 control={form.control}
                 name="initialSelection"
@@ -228,6 +254,12 @@ export function CostEstimator() {
                         <p className="text-3xl font-bold text-primary">{estimate.estimatedDuration}</p>
                     </div>
                 </div>
+                 <Button asChild className="w-full bg-cta hover:bg-cta/90 text-cta-foreground">
+                    <Link href={`/contact?quote=${encodeURIComponent(formatQuoteForMessage())}`}>
+                        <Send className="mr-2"/>
+                        Request this Quote
+                    </Link>
+                </Button>
             </div>
           )}
         </CardContent>

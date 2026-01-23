@@ -2,6 +2,7 @@ import { ContactForm } from '@/components/contact-form';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
+import { Suspense } from 'react';
 
 const contactDetails = [
   {
@@ -77,7 +78,9 @@ export default function ContactPage() {
               ))}
             </div>
             <div className="lg:col-span-2">
-              <ContactForm />
+              <Suspense>
+                <ContactForm />
+              </Suspense>
             </div>
           </div>
         </div>
