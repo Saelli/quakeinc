@@ -64,15 +64,15 @@ export function AIChatWidget() {
   return (
     <>
       <Button
-        className="fixed bottom-4 right-4 h-14 w-14 rounded-full shadow-lg bg-primary hover:bg-primary/90"
+        className="fixed bottom-4 right-4 h-12 w-12 rounded-full shadow-lg bg-primary hover:bg-primary/90"
         size="icon"
         onClick={() => setIsOpen(true)}
       >
-        <MessageSquare className="h-7 w-7" />
+        <MessageSquare className="h-6 w-6" />
         <span className="sr-only">Open Chat</span>
       </Button>
       <Sheet open={isOpen} onOpenChange={setIsOpen}>
-        <SheetContent className="flex flex-col">
+        <SheetContent className="flex flex-col max-w-[360px] h-[420px] top-auto p-4">
           <SheetHeader>
             <SheetTitle className="flex items-center gap-2 font-headline">
               <Bot />
