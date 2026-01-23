@@ -35,14 +35,6 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/pricing"
-                  className="text-sm text-primary-foreground/80 hover:text-primary-foreground"
-                >
-                  Pricing
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/contact"
                   className="text-sm text-primary-foreground/80 hover:text-primary-foreground"
                 >
