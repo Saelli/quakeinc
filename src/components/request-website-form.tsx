@@ -210,7 +210,7 @@ export function RequestWebsiteForm() {
             </fieldset>
           </CardContent>
           <CardFooter>
-            <Button type="submit" className="w-full bg-cta hover:bg-cta/90 text-cta-foreground" disabled={isPending}>
+            <Button type="submit" className="w-full bg-gradient-cta text-cta-foreground transition hover:brightness-110" disabled={isPending}>
               {isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
               Submit Request
             </Button>

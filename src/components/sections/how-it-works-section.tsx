@@ -59,7 +59,7 @@ export function HowItWorksSection() {
           ))}
         </div>
         <div className="mt-12 text-center">
-          <Button asChild size="lg" className="bg-cta hover:bg-cta/90 text-cta-foreground">
+          <Button asChild size="lg" className="bg-gradient-cta text-cta-foreground transition hover:brightness-110">
             <Link href="/contact">Get a Free Consultation</Link>
           </Button>
         </div>

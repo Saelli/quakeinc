@@ -254,7 +254,7 @@ export function CostEstimator() {
                         <p className="text-3xl font-bold text-primary">{estimate.estimatedDuration}</p>
                     </div>
                 </div>
-                 <Button asChild className="w-full bg-cta hover:bg-cta/90 text-cta-foreground">
+                 <Button asChild className="w-full bg-gradient-cta text-cta-foreground transition hover:brightness-110">
                     <Link href={`/contact?quote=${encodeURIComponent(formatQuoteForMessage())}`}>
                         <Send className="mr-2"/>
                         Request this Quote

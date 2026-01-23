@@ -17,7 +17,7 @@ export function HeroSection() {
         />
         Your browser does not support the video tag.
       </video>
-      <div className="absolute inset-0 bg-gradient-to-t from-primary/50 to-primary/80" />
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/70 via-primary/50 to-accent/70" />
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-primary-foreground">
         <div className="container mx-auto px-4">
           <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
@@ -30,7 +30,7 @@ export function HeroSection() {
             <Button
               size="lg"
               asChild
-              className="bg-cta text-cta-foreground hover:bg-cta/90"
+              className="bg-gradient-cta text-cta-foreground transition hover:brightness-110"
             >
               <Link href="/contact">Get a Free Consultation</Link>
             </Button>

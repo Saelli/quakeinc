@@ -9,6 +9,9 @@ export default {
   ],
   theme: {
     extend: {
+      backgroundImage: {
+        'gradient-cta': 'linear-gradient(to right, hsl(var(--cta)), hsl(var(--cta-gradient-to)))',
+      },
       fontFamily: {
         body: ['"PT Sans"', 'sans-serif'],
         headline: ['"PT Sans"', 'sans-serif'],
@@ -50,6 +53,7 @@ export default {
         ring: 'hsl(var(--ring))',
         cta: {
           DEFAULT: 'hsl(var(--cta))',
+          'gradient-to': 'hsl(var(--cta-gradient-to))',
           foreground: 'hsl(var(--cta-foreground))',
         },
         chart: {

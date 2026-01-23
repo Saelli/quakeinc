@@ -92,7 +92,7 @@ export function Header() {
           </Button>
           <Button
             asChild
-            className="bg-cta text-cta-foreground hover:bg-cta/90"
+            className="bg-gradient-cta text-cta-foreground transition hover:brightness-110"
           >
             <Link href="/contact">Free Consultation</Link>
           </Button>

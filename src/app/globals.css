@@ -24,6 +24,7 @@
     --input: 0 0% 89.8%;
     --ring: 0 83% 24%;
     --cta: 160 93% 23%;
+    --cta-gradient-to: 160 80% 30%;
     --cta-foreground: 0 0% 98%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
@@ -54,6 +55,7 @@
     --input: 212 87% 15%;
     --ring: 0 83% 44%;
     --cta: 160 93% 33%;
+    --cta-gradient-to: 160 80% 40%;
     --cta-foreground: 0 0% 98%;
   }
 }
