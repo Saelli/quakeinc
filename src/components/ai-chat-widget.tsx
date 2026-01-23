@@ -72,7 +72,7 @@ export function AIChatWidget() {
         <span className="sr-only">Open Chat</span>
       </Button>
       <Sheet open={isOpen} onOpenChange={setIsOpen}>
-        <SheetContent className="flex flex-col max-w-[360px] h-[420px] top-auto p-4">
+        <SheetContent className="flex flex-col max-w-[360px] h-[420px] top-auto bottom-[5.5rem] right-4 rounded-lg border p-4">
           <SheetHeader>
             <SheetTitle className="flex items-center gap-2 font-headline">
               <Bot />
