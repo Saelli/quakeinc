@@ -7,7 +7,7 @@ import { Footer } from '@/components/layout/footer';
 import { AIChatWidget } from '@/components/ai-chat-widget';
 
 export const metadata: Metadata = {
-  title: 'Quake Technology | Custom Web Design for Small Businesses',
+  title: 'Quake Technology inc | Custom Web Design for Small Businesses',
   description:
     'We build robust, scalable, and secure web solutions for modern businesses.',
 };

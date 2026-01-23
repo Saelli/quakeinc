@@ -99,7 +99,7 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t border-secondary-foreground/20 pt-8 text-center text-sm text-secondary-foreground/70">
           <p>
-            © {new Date().getFullYear()} Quake Technology. All rights
+            © {new Date().getFullYear()} Quake Technology inc. All rights
             reserved.
           </p>
         </div>

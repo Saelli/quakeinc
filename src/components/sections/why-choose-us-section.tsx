@@ -16,22 +16,22 @@ export function WhyChooseUsSection() {
             </h2>
             <p className="mt-4 text-muted-foreground">
               When choosing a training center or service provider, Quake
-              Technology Inc stands out as a premier option due to its
+              Technology inc stands out as a premier option due to its
               unparalleled expertise and extensive experience. With over 100
-              years of combined professional experience, Quake Technology Inc
+              years of combined professional experience, Quake Technology inc
               has established itself as a trusted industry leader. Their team of
               highly skilled and knowledgeable professionals brings a wealth of
               expertise to the table, ensuring top-notch training and services
               for their customers.
             </p>
             <p className="mt-4 text-muted-foreground">
-              By partnering with Quake Technology Inc, customers can benefit
+              By partnering with Quake Technology inc, customers can benefit
               from a rich history of successful projects, innovative solutions,
               and a deep understanding of the industry’s evolving needs. Their
               seasoned professionals possess a comprehensive understanding of
               the latest technologies, trends, and best practices, enabling
               them to deliver tailored solutions that meet and exceed customer
-              expectations. Quake Technology Inc’s commitment to excellence and
+              expectations. Quake Technology inc’s commitment to excellence and
               their track record of delivering exceptional results make them
               the ideal choice for any organization seeking a reliable and
               experienced training center or service provider.
