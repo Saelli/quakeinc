@@ -1,4 +1,3 @@
-import { Badge } from '@/components/ui/badge';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 
@@ -10,10 +9,12 @@ export function WhyUsSection() {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-center">
           <div className="order-2 md:order-1">
-            <Badge>Why Us</Badge>
-            <h2 className="mt-4 font-headline text-3xl font-bold md:text-4xl">
-              100+ Years of Combined Experience
+            <h2 className="font-headline text-4xl font-bold md:text-5xl">
+              Why Us?
             </h2>
+            <p className="mt-6 text-xl font-semibold text-primary">
+              100+ Years of Combined Experience
+            </p>
             <p className="mt-4 text-muted-foreground">
               When choosing a training center or service provider, Quake
               Technology inc stands out as a premier option due to its

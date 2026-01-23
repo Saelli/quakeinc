@@ -1,11 +1,10 @@
 import { CtaSection } from '@/components/sections/cta-section';
-import { PortfolioSection } from '@/components/sections/portfolio-section';
 import { WhyUsSection } from '@/components/sections/why-us-section';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
 
 export default function PortfolioPage() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'portfolio-ecommerce');
+  const heroImage = PlaceHolderImages.find((img) => img.id === 'why-choose-us');
 
   return (
     <>
@@ -22,15 +21,14 @@ export default function PortfolioPage() {
         <div className="absolute inset-0 bg-primary/80" />
         <div className="container relative z-10 mx-auto text-center text-primary-foreground">
           <h1 className="font-headline text-4xl font-bold md:text-5xl">
-            Our Work
+            Why Us?
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-foreground/90">
-            Check out some of our recent projects.
+            Discover why Quake Technology inc is the partner of choice for businesses looking to thrive.
           </p>
         </div>
       </section>
 
-      <PortfolioSection />
       <WhyUsSection />
       <CtaSection />
     </>
