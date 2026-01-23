@@ -1,4 +1,6 @@
 import { CtaSection } from '@/components/sections/cta-section';
+import { PortfolioSection } from '@/components/sections/portfolio-section';
+import { TestimonialsSection } from '@/components/sections/testimonials-section';
 import { WhyUsSection } from '@/components/sections/why-us-section';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Image from 'next/image';
@@ -30,6 +32,8 @@ export default function PortfolioPage() {
       </section>
 
       <WhyUsSection />
+      <PortfolioSection />
+      <TestimonialsSection />
       <CtaSection />
     </>
   );
