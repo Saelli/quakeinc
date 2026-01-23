@@ -73,9 +73,9 @@ export function AIChatWidget() {
       </Button>
       <Sheet open={isOpen} onOpenChange={setIsOpen}>
         <SheetContent className="flex flex-col max-w-[360px] h-[480px] top-auto bottom-20 right-4 rounded-xl border p-0 overflow-hidden shadow-2xl">
-          <SheetHeader className="bg-primary text-primary-foreground p-4">
+          <SheetHeader className="p-4 border-b">
             <SheetTitle className="flex items-center gap-2 font-headline">
-              <Bot />
+              <Bot className="text-primary" />
               AI Support Chat
             </SheetTitle>
           </SheetHeader>
