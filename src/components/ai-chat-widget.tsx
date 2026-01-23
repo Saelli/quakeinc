@@ -64,26 +64,26 @@ export function AIChatWidget() {
   return (
     <>
       <Button
-        className="fixed bottom-4 right-4 h-12 w-12 rounded-full shadow-lg bg-primary hover:bg-primary/90"
+        className="fixed bottom-4 right-4 h-14 w-14 rounded-full shadow-lg bg-primary hover:bg-primary/90"
         size="icon"
         onClick={() => setIsOpen(true)}
       >
-        <MessageSquare className="h-6 w-6" />
+        <MessageSquare className="h-7 w-7" />
         <span className="sr-only">Open Chat</span>
       </Button>
       <Sheet open={isOpen} onOpenChange={setIsOpen}>
-        <SheetContent className="flex flex-col max-w-[360px] h-[420px] top-auto bottom-[5.5rem] right-4 rounded-lg border p-4">
-          <SheetHeader>
+        <SheetContent className="flex flex-col max-w-[360px] h-[480px] top-auto bottom-20 right-4 rounded-xl border p-0 overflow-hidden shadow-2xl">
+          <SheetHeader className="bg-primary text-primary-foreground p-4">
             <SheetTitle className="flex items-center gap-2 font-headline">
               <Bot />
               AI Support Chat
             </SheetTitle>
           </SheetHeader>
-          <ScrollArea className="flex-1 pr-4 -mr-6 my-4">
-            <div className="space-y-4">
+          <ScrollArea className="flex-1">
+            <div className="space-y-4 p-4">
               <div className="flex items-start gap-3">
                   <Avatar className="h-8 w-8 border-2 border-primary">
-                      <AvatarFallback>
+                      <AvatarFallback className="bg-primary-foreground text-primary">
                           <Bot size={20} />
                       </AvatarFallback>
                   </Avatar>
@@ -101,14 +101,14 @@ export function AIChatWidget() {
                 >
                   {message.role === 'assistant' && (
                     <Avatar className="h-8 w-8 border-2 border-primary">
-                      <AvatarFallback>
+                      <AvatarFallback className="bg-primary-foreground text-primary">
                         <Bot size={20} />
                       </AvatarFallback>
                     </Avatar>
                   )}
                   <div
                     className={cn(
-                      'max-w-[80%] whitespace-pre-wrap rounded-lg p-3 text-sm',
+                      'max-w-[80%] whitespace-pre-wrap rounded-lg p-3 text-sm shadow-sm',
                       message.role === 'user'
                         ? 'bg-primary text-primary-foreground'
                         : 'bg-muted'
@@ -137,18 +137,18 @@ export function AIChatWidget() {
               {isLoading && (
                  <div className="flex items-start gap-3">
                   <Avatar className="h-8 w-8 border-2 border-primary">
-                    <AvatarFallback>
+                    <AvatarFallback className="bg-primary-foreground text-primary">
                       <Bot size={20} />
                     </AvatarFallback>
                   </Avatar>
                   <div className="rounded-lg bg-muted p-3 text-sm">
-                      <Loader2 className="h-5 w-5 animate-spin" />
+                      <Loader2 className="h-5 w-5 animate-spin text-primary" />
                   </div>
                 </div>
               )}
             </div>
           </ScrollArea>
-          <SheetFooter>
+          <SheetFooter className="p-4 bg-background border-t">
             <form
               className="flex w-full items-center gap-2"
               onSubmit={(e) => {
@@ -157,6 +157,7 @@ export function AIChatWidget() {
               }}
             >
               <Input
+                className="bg-muted border-muted-foreground/20"
                 type="text"
                 placeholder="Ask a question..."
                 value={input}
