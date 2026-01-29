@@ -71,7 +71,7 @@ export async function submitWebsiteRequest(data: z.infer<typeof websiteRequestSc
 
 // Cost Estimator Action
 const costEstimatorInputSchema = z.object({
-  initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
+  initialSelection: z.enum(['website', 'app', 'landing-page', 'mock-up']),
   addOns: z.array(z.string()).optional(),
 });
 
@@ -92,19 +92,19 @@ export async function getCostEstimate(
 
   switch (input.initialSelection) {
     case 'website':
-      price = 2000;
+      price = 5000;
       duration = '2-4 weeks';
       break;
     case 'app':
-      price = 5000;
+      price = 10000;
       duration = '4-6 weeks';
       break;
-    case 'both':
-      price = 6000;
-      duration = '6-8 weeks';
+    case 'landing-page':
+      price = 2500;
+      duration = '1-2 weeks';
       break;
     case 'mock-up':
-      price = 500;
+      price = 3000;
       duration = '1 week';
       break;
   }
