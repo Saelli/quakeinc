@@ -1,3 +1,4 @@
+
 import { ContactForm } from '@/components/contact-form';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Mail, MapPin, Phone } from 'lucide-react';
@@ -7,19 +8,19 @@ const contactDetails = [
   {
     icon: <Mail className="h-6 w-6 text-primary" />,
     title: 'Email',
-    value: 'contact@quaketech.com',
-    href: 'mailto:contact@quaketech.com',
+    value: 'jc@quaketechs.com',
+    href: 'mailto:jc@quaketechs.com',
   },
   {
     icon: <Phone className="h-6 w-6 text-primary" />,
     title: 'Phone',
-    value: '(123) 456-7890',
-    href: 'tel:123-456-7890',
+    value: '773-217-8253',
+    href: 'tel:773-217-8253',
   },
   {
     icon: <MapPin className="h-6 w-6 text-primary" />,
     title: 'Office',
-    value: '123 Launch Ave, Orbit City, OS 12345',
+    value: '815 W 63rd Chicago IL 60621',
   },
 ];
 

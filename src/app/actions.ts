@@ -71,7 +71,7 @@ export async function submitWebsiteRequest(data: z.infer<typeof websiteRequestSc
 
 // Cost Estimator Action
 const costEstimatorInputSchema = z.object({
-  initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
+  initialSelection: z.enum(['website', 'app', 'landing-page', 'mock-up']),
   addOns: z.array(z.string()).optional(),
 });
 
@@ -92,31 +92,25 @@ export async function getCostEstimate(
 
   switch (input.initialSelection) {
     case 'website':
-      price = 2000;
+      price = 5000;
       duration = '2-4 weeks';
       break;
     case 'app':
-      price = 5000;
+      price = 10000;
       duration = '4-6 weeks';
       break;
-    case 'both':
-      price = 6000;
-      duration = '6-8 weeks';
+    case 'landing-page':
+      price = 2500;
+      duration = '1-2 weeks';
       break;
     case 'mock-up':
-      price = 500;
-      duration = '1 week';
+      price = 3000;
+      duration = '3 weeks';
       break;
   }
 
   if (input.addOns) {
-    if (input.addOns.includes('ecommerce')) price += 1500;
-    if (input.addOns.includes('cms')) price += 1000;
-    if (input.addOns.includes('analytics')) price += 750;
-    if (input.addOns.includes('support')) price += 500;
-    if (input.addOns.includes('ai-features')) price += 2500;
-    if (input.addOns.includes('payments')) price += 1200;
-    if (input.addOns.includes('admin-dashboard')) price += 2000;
+    price += input.addOns.length * 2750;
   }
 
   // Simulate network latency for a better user experience

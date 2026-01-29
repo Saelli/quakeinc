@@ -27,7 +27,7 @@ import { getCostEstimate, type CostEstimatorOutput } from '@/app/actions';
 import { DollarSign, Loader2, Clock, Calculator } from 'lucide-react';
 
 const formSchema = z.object({
-  initialSelection: z.enum(['website', 'app', 'both', 'mock-up']),
+  initialSelection: z.enum(['website', 'app', 'landing-page', 'mock-up']),
   addOns: z.array(z.string()).optional(),
 });
 
@@ -106,15 +106,15 @@ export function CostEstimator() {
                         </FormItem>
                          <FormItem className="flex items-center space-x-3 space-y-0 rounded-md border p-4 has-[[data-state=checked]]:border-primary">
                           <FormControl>
-                            <RadioGroupItem value="both" />
+                            <RadioGroupItem value="landing-page" />
                           </FormControl>
-                          <FormLabel className="font-normal">Website & App</FormLabel>
+                          <FormLabel className="font-normal">Landing Page</FormLabel>
                         </FormItem>
                          <FormItem className="flex items-center space-x-3 space-y-0 rounded-md border p-4 has-[[data-state=checked]]:border-primary">
                           <FormControl>
                             <RadioGroupItem value="mock-up" />
                           </FormControl>
-                          <FormLabel className="font-normal">Mock-up Version</FormLabel>
+                          <FormLabel className="font-normal">Mock-up</FormLabel>
                         </FormItem>
                       </RadioGroup>
                     </FormControl>

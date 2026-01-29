@@ -69,7 +69,7 @@ export function Header() {
       className={cn(
         'sticky top-0 z-40 w-full transition-all duration-300',
         isScrolled
-          ? 'border-b border-primary-foreground/20 bg-primary/80 backdrop-blur-sm'
+          ? 'border-b border-white/20 bg-red-500/80 backdrop-blur-sm'
           : 'bg-primary'
       )}
     >
@@ -88,7 +88,7 @@ export function Header() {
             variant="outline"
             className="hidden sm:inline-flex border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary"
           >
-            <Link href="/request-website">Request a Website</Link>
+            <Link href="/request-website">Request Mobile App Android IOS</Link>
           </Button>
           <Button
             asChild
@@ -120,7 +120,7 @@ export function Header() {
                     <MobileNavLink key={link.href} {...link} />
                   ))}
                   <Button asChild size="lg" className="mt-4">
-                    <Link href="/request-website">Request a Website</Link>
+                    <Link href="/request-website">Request Mobile App Android IOS</Link>
                   </Button>
                 </div>
               </SheetContent>
