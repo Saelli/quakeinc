@@ -105,7 +105,7 @@ export async function getCostEstimate(
       break;
     case 'mock-up':
       price = 3000;
-      duration = '1 week';
+      duration = '3 weeks';
       break;
   }
 
